@@ -1,0 +1,33 @@
+{
+  "name": "cartesian-core-theme",
+  "displayName": "Cartesian Core Theme",
+  "description": "Visual Studio Dark UI with custom pastel text colors.",
+  "publisher": "thiago-local",
+  "version": "0.0.5",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thiagomurtinho/cartesian-core-theme.git"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "cartesian-core-dark",
+        "label": "Cartesian Core Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/cartesian-core-dark.json"
+      },
+      {
+        "id": "cartesian-core-light",
+        "label": "Cartesian Core Light",
+        "uiTheme": "vs",
+        "path": "./themes/cartesian-core-light.json"
+      }
+    ]
+  }
+}
